@@ -1,4 +1,4 @@
-![Metro-Logo](https://user-images.githubusercontent.com/28807595/64275051-9f5a6680-cf3c-11e9-89bd-2486f417c740.png)
+![Banner](https://raw.githubusercontent.com/SiliconSloth/Metro/master/banner.png)
 ## What is Metro?
 Metro is a simple and flexible version control and file syncing system. Conceptually very similar to Git, it is designed to make it easy for teams of programmers of any size to keep track of how their code has changed over time and collaborate on different parts of the code in parallel. Having learned from Git's shortcomings, Metro has two central design philosophies that differentiate it from Git:
 1. The repository is a tool to work on and transfer code between computers, not just an archive for finished code:
