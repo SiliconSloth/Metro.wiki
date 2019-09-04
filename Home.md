@@ -6,10 +6,29 @@ Here is common scene when trying to commit a file:
 ```bash
 > git add -A
 > git commit -m "Changed file"
+[master 6c3a3de] Changed file
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 > git push
-Updates were rejected because the remote contains work that you do not have locally
+To github.com:Black-Photon/Git-Testing.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'git@github.com:Black-Photon/Git-Testing.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 > git pull
-Merge into master
+<Goes to vim to edit commit message>
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), done.
+From github.com:Black-Photon/Git-Testing
+   4436cfd..f88f912  master     -> origin/master
+Merge made by the 'recursive' strategy.
+ Readme.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 > git push
 ```
 Having to do so much is difficult to learn and not at all intuitive. Why do you need to add files? What does -m do? What order do I pull and push? It also takes up time working out all the commands each time. Now what if that was:
