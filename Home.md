@@ -1,7 +1,12 @@
-## What is Metro?
-Metro is a Git wrapper to vastly simplify its use. It intends to steer away from details and confusing tags to make repository management something the user controls, reducing the number of commands to remember to a few intuitive ones, and treating the repository as something continually worked on.
-
 ## What's wrong with Git?
+### Gets used for file syncing when it probably shouldn't be
+Git repositories are meant to be a place to store finished parts of your code, in a manner that makes it easy for multiple people to work on different features in parallel. While Git is an excellent choice for this purpose, we feel that its approach is outdated and fails to effectively fulfil the needs of the modern programmer. Git was designed for the days when programmers would write all their code at one computer, and only commit and push it to the repo once they had finished a feature completely. However, nowadays it is common for people to use many different computers (laptop, work computer, home desktop...) and want to switch machines partway through writing a feature. The correct way to solve this problem is probably to use a separate directory syncing tool to transfer the work-in-progress code, using the Git repo only for completed commits, however in practice most people just end up committing random half-finished changes when they need to leave in a hurry. This can lead to Git repositories filled with lots of poor-quality commits, with actual completed feature commits few and far between.
+
+In contrast, Metro is _made_ for syncing unfinished code between computers. Rather than having to commit halfway through a semicolon every time you leave the room, Metro syncs the current contents of the working directory into the repo so that you can easily transfer your work to another machine without leaving loads of broken commits in the repo. Metro treats the repo as a living, changing thing that includes the very latest versions of your code, rather than just the finished archived stuff.
+
+### When it breaks, it **BREAKS**
+When you know the basics of Git (and remember to add your files before committing, and to push after committing, and to pull before working on the code) it is a simple and easy system to use. Unfortunately, when something goes wrong, it really does go wrong. 
+
 Here is common scene when trying to commit a file:
 ```bash
 > git add -A
@@ -43,7 +48,7 @@ Total 5 (delta 0), reused 1 (delta 0)
 To github.com:Black-Photon/Git-Testing.git
    f88f912..4129e5e  master -> master
 ```
-Having to do so much is difficult to learn and not at all intuitive. Why do you need to add files? What does -m do? What order do I pull and push? It also takes up time working out all the commands each time. Now what if that was:
+Having to do so much is difficult to learn and not at all intuitive. Why do you need to add files? What does -m do? In what order do I pull and push? It also takes up time working out all the commands each time. Now what if that was:
 ```bash
 > metro checkpoint "Changed file"
 Checkpoint Created Successfully
