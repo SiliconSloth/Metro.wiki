@@ -30,6 +30,14 @@ Merge made by the 'recursive' strategy.
  Readme.md | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)
 > git push
+Enumerating objects: 9, done.
+Counting objects: 100% (8/8), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (4/4), done.
+Writing objects: 100% (5/5), 588 bytes | 588.00 KiB/s, done.
+Total 5 (delta 0), reused 1 (delta 0)
+To github.com:Black-Photon/Git-Testing.git
+   f88f912..4129e5e  master -> master
 ```
 Having to do so much is difficult to learn and not at all intuitive. Why do you need to add files? What does -m do? What order do I pull and push? It also takes up time working out all the commands each time. Now what if that was:
 ```bash
