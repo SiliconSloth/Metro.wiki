@@ -17,7 +17,7 @@ Having to do so much is difficult to learn and not at all intuitive. Why do you 
 > metro checkpoint "Changed file"
 > metro sync
 Conflict Found:
-[0] Absorb local master line into origin master line
+[0] Absorb local master line into remote master line
 [1] Move local changes to new line master-local
 > 0
 Successfully Absorbed Changes
@@ -27,7 +27,7 @@ Successfully Absorbed Changes
 We've tried to reduce the number of inconveniences you encounter with git as much as possible while still keeping the functionality you need:
 * As a Git wrapper, Metro is fully compatible with all Git tools
 * No staging area or adding files - all files are automatically added to checkpoints
-* Push and pull combined into one command to sync the current line with the origin
+* Push and pull combined into one command to sync the current line with the remote
 * Simple method to delete or return to past checkpoints
 * Patching last checkpoint with current work to fix mistakes or reduce small checkpoints
 * Ignores files recently added to .ignore's rather than deleting them from other machines that then sync
