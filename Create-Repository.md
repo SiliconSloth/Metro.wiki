@@ -1,4 +1,3 @@
-### Create Repository
 To create a repository with metro, you use the create command:
 ```bash
 metro create
