@@ -2,7 +2,9 @@
 * **[[Home]]**
 * **Commands**
   * [[Create Repository]]
-  * [[Checkpoint]]
+  * [[Commit]]
   * [[Sync]]
   * [[Absorb]]
+  * [[Line]]
+  * [[Switch]]
 * [[Metro vs Git]]
