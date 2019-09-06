@@ -10,10 +10,7 @@ Metro is a simple and flexible version control and file syncing system. Conceptu
    users scouring Stack Overflow to find a complicated solution that involves internal parts of Git they've never heard 
    of. Metro, on the other hand, doesn't have this issue; the repository is a tool for working on the code, so why not fix 
    issues there too? When conflicts occur Metro will offer to make separate branches for each version, making it simple 
-   and intuitive to fix the problem yourself. Unlike Git Metro doesn't expect you to keep every singe checkpoint and 
-   branch in the repo forever, so you can do such things without forever leaving ugly mess in your repo. But don't worry, 
-   Metro will still have support for "archived" checkpoints, designed to be more tidy and permanent, allowing to still 
-   keep your archived code neat and tidy.
+   and intuitive to fix the problem yourself. And you always are given the option to resolve quickly by absorbing if you prefer.
 
 ## Switching from Git?
 See [this page](https://github.com/SiliconSloth/Metro/wiki/Metro-vs-Git) explaining the differences between Metro and Git in more depth.
