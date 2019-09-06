@@ -1,7 +1,7 @@
-## Creating a Checkpoint
-To create a checkpoint you can use:
+## Creating a Commit
+To create a commit you can use:
 ```bash
-metro checkpoint "Message"
+metro commit "Message"
 ```
 Which is equivalent to:
 ```bash
@@ -9,22 +9,22 @@ git add -A
 git commit -m "Message"
 ```
 
-## Patching a Checkpoint
-You can patch a checkpoint by using patch:
+## Patching a Commit
+You can patch a commit by using patch:
 ```bash
 metro patch <message>
 ```
-With <message> replacing the checkpoint message if added
+With <message> replacing the commit message if added
 
 This is the same as `amend` in Git:
 ```bash
 git commit --amend [--no-edit]
 ```
 
-## Deleting a Checkpoint
-You can also delete a checkpoint by using delete:
+## Deleting a Commit
+You can also delete a commit by using delete:
 ```bash
-metro delete checkpoint <num>
+metro delete commit <num>
 ```
 Using <num> to specify how far back to go (Or leave blank for last)
 
@@ -33,7 +33,7 @@ Which is the alternative to `reset` in Git:
 git reset --soft HEAD~1
 ```
 
-Keep in mind your changes for all those checkpoints will still be stored in the WIP checkpoint.
+Keep in mind your changes for all those commits will still be stored in the WIP commit.
 
 However you can delete that too using:
 ```bash
