@@ -37,6 +37,6 @@ Keep in mind your changes for all those commits will still be stored in the WIP 
 
 However you can delete that too using:
 ```bash
-metro delete checkpoint WIP
+metro delete commit WIP
 ```
 This will return the repository to the last commit
