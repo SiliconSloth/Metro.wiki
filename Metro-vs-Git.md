@@ -52,8 +52,8 @@ To github.com:Black-Photon/Git-Testing.git
 ```
 Having to do so much is difficult to learn and not at all intuitive. Why do you need to add files? What does -m do? In what order do I pull and push? It also takes up time working out all the commands each time. Now what if that was:
 ```bash
-> metro checkpoint "Changed file"
-Checkpoint Created Successfully
+> metro commit "Changed file"
+Committed Successfully
 
 > metro sync
 Conflict Found:
@@ -66,9 +66,9 @@ Successfully Absorbed Changes
 ## Features
 We've tried to reduce the number of inconveniences you encounter with git as much as possible while still keeping the functionality you need:
 * As a Git wrapper, Metro is fully compatible with all Git tools
-* No staging area or adding files - all files are automatically added to checkpoints
+* No staging area or adding files - all files are automatically added to commits
 * Push and pull combined into one command to sync the current line with the remote
-* Simple method to delete or return to past checkpoints
-* Patching last checkpoint with current work to fix mistakes or reduce small checkpoints
+* Simple method to delete or return to past commits
+* Patching last commit with current work to fix mistakes or reduce small commits
 * Ignores files recently added to .ignore's rather than deleting them from other machines that then sync
-* Locking lines to avoid new users checkpointing all their code to the production line
+* Locking lines to avoid new users committing all their code to the production line
