@@ -17,5 +17,5 @@ git checkout <initial-line>
 git stash apply
 ```
 
-### Note for Git Users and Troubleshooting
+### Note for Git Users and Troubleshooting:
 Data is internally saved via a commit on a branch called `branch-name#wip`
