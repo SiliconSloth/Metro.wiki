@@ -14,4 +14,5 @@ Here's some examples to show you how to get started with Metro quickly:
 > metro switch master
 > metro absorb lemons             # Absorbs lines to make one line
 Line absorbed into master
-> metro sync lemons@user.git      # Syncs with remote```
+> metro sync lemons@user.git      # Syncs with remote
+```
