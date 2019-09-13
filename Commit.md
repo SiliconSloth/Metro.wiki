@@ -26,7 +26,7 @@ You can also delete a commit by using delete:
 ```bash
 metro delete commit <num>
 ```
-Using <num> to specify how far back to go (Or leave blank for last)
+Using <num> to specify how far back to go (or leave blank for last)
 
 Which is the alternative to `reset` in Git:
 ```bash
