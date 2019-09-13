@@ -14,9 +14,9 @@ You can also delete a line by using delete:
 metro delete line <num>
 ```
 
-Which and has the alternative in Git:
+Which has the alternative in Git:
 ```bash
 git branch -d branch_name
 ```
 
-Be aware this means ALL data will be deleted from that branch - be very careful using it
+Be aware this means ALL data will be deleted from that branch - be very careful using it.
