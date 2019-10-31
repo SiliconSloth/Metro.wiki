@@ -9,3 +9,4 @@
   * [[Switch]]
 * [[Metro vs Git]]
 * [[Quickstart]]
+* [[Install]]
